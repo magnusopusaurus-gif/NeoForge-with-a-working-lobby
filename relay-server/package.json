@@ -1,0 +1,10 @@
+{
+  "name": "neoforge-relay-server",
+  "version": "1.0.0",
+  "description": "Matchmaking and TCP relay server for NeoForge multiplayer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
