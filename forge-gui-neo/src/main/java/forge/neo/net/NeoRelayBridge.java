@@ -16,9 +16,9 @@ public final class NeoRelayBridge {
     private static ServerSocket localServer;
     private static volatile boolean running = false;
 
-    // Servidor relay público por defecto (puede configurarse)
-    public static final String DEFAULT_RELAY_HOST = "127.0.0.1"; // O IP pública del servidor relay
-    public static final int DEFAULT_RELAY_PORT = 7777;
+    // Servidor relay público por defecto (configurable por propiedad -Dneoforge.relay.host=...)
+    public static final String DEFAULT_RELAY_HOST = System.getProperty("neoforge.relay.host", "relay.neoforge.dokkodolabs.com");
+    public static final int DEFAULT_RELAY_PORT = Integer.getInteger("neoforge.relay.port", 7777);
 
     private NeoRelayBridge() {
     }
