@@ -4,6 +4,15 @@ Una interfaz moderna para **Magic: the Gathering**, sobre el motor de [Forge](ht
 
 ---
 
+## 📱 Android Users (APK & Descarga)
+
+Si vas a jugar o probar desde un dispositivo **Android**:
+1. Puedes descargar la versión APK oficial compatible con NeoForge desde la página de itch.io de Dokkodolabs: **[dokkodolabs.itch.io/neo-forge](https://dokkodolabs.itch.io/neo-forge)**.
+2. Instala el APK en tu móvil o tablet Android.
+3. Una vez abierto en Android, ve a **Partida Privada (Online)** e introduce el **Código de Sala** de 4 letras que te proporcione el anfitrión (PC o móvil) para unirte a la partida instantáneamente mediante el servidor Relay.
+
+---
+
 ## 🚀 ¿Qué hay de nuevo en esta versión? (Lobby & Relay Matchmaking)
 
 Para solucionar los problemas clásicos de conexión multijugador (jugadores detrás de CGNAT, datos móviles o routers cerrados), hemos integrado un **Sistema de Relay TCP y Matchmaking por Códigos de Sala**:
@@ -13,10 +22,9 @@ Para solucionar los problemas clásicos de conexión multijugador (jugadores det
 
 ---
 
-## 📥 Descargas y Pruebas para Testers
+## 📥 Descargas y Pruebas para Testers (Escritorio)
 
 - **Paquete de Escritorio (Windows / Linux / macOS):** Descarga el archivo comprimido listo para usar en [`dist/neoforge-relay-lobby.zip`](dist/neoforge-relay-lobby.zip).
-- **Versión Android (APK):** Puedes compilar el APK con soporte para el nuevo lobby usando el perfil móvil de Forge o descargarlo desde las releases del repositorio.
 
 ---
 
@@ -42,7 +50,7 @@ Para jugar a través de internet entre distintas redes (por ejemplo, PC en casa 
 
 ## 🎮 Cómo Jugar Online con Códigos de Sala
 
-1. Asegúrate de que el servidor relay está activo (por defecto configurado en `NeoRelayBridge.java`).
+1. Asegúrate de que el servidor relay está activo.
 2. **Anfitrión:** Abre NeoForge -> *Partida Privada (Online)* -> *Crear Partida*. Comparte tu código de 4 letras con tu amigo.
 3. **Invitado:** Abre NeoForge (PC o Android) -> *Partida Privada (Online)* -> Introduce el código de sala en el campo de unirse y pulsa *Conectar*.
 4. ¡Disfruten de la partida sin preocuparse por el router ni por abrir puertos!
