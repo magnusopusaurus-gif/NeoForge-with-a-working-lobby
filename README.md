@@ -4,12 +4,13 @@ Una interfaz moderna para **Magic: the Gathering**, sobre el motor de [Forge](ht
 
 ---
 
-## 📱 Android Users (APK & Descarga)
+## 📱 Android Users (APK & Versión Personalizada)
 
-Si vas a jugar o probar desde un dispositivo **Android**:
-1. Puedes descargar la versión APK oficial compatible con NeoForge desde la página de itch.io de Dokkodolabs: **[dokkodolabs.itch.io/neo-forge](https://dokkodolabs.itch.io/neo-forge)**.
-2. Instala el APK en tu móvil o tablet Android.
-3. Una vez abierto en Android, ve a **Partida Privada (Online)** e introduce el **Código de Sala** de 4 letras que te proporcione el anfitrión (PC o móvil) para unirte a la partida instantáneamente mediante el servidor Relay.
+> ⚠️ **Nota importante:** Esta versión incluye nuestro sistema propio y exclusivo de **Lobby por Códigos de Sala y Relay TCP**. Las versiones oficiales externas no cuentan con esta característica.
+
+Para probar esta versión en **Android**:
+1. Puedes compilar o generar el APK actualizado directamente desde este repositorio (rama `main` / `feature/relay-matchmaking`) utilizando el soporte móvil integrado en el reactor de Forge.
+2. Una vez instalado tu APK personalizado en el dispositivo Android, ve a **Partida Privada (Online)** e introduce el **Código de Sala** de 4 letras proporcionado por el anfitrión para conectarte mediante nuestro servidor Relay.
 
 ---
 
