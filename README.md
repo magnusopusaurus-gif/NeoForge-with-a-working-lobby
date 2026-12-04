@@ -1,7 +1,10 @@
-# NeoForge
+# NeoForge (With Working Lobby & TCP Relay Matchmaking)
 
-A new interface for playing **Magic: the Gathering against the AI**, on top of the
-[Forge](https://github.com/Card-Forge/forge) rules engine.
+🎮 **Download testing package:** [`dist/neoforge-relay-lobby.zip`](dist/neoforge-relay-lobby.zip) — Complete source and packaging with zero-config room code multiplayer.
+
+🌐 **Relay Server:** Located in [`relay-server/`](relay-server/), ready to deploy on Render, Railway, or run locally using `./relay-server/start-relay.sh` or `start-relay.bat`.
+
+---
 
 Forge has the rules, the 33,000 cards and an AI that has been getting polished for years.
 What it doesn't have is an interface from this century. NeoForge is that and only that:
